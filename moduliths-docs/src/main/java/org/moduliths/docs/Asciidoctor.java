@@ -284,7 +284,7 @@ class Asciidoctor {
 
 		if (type.isEventListener()) {
 
-			if (!docSource.isPresent()) {
+			if (docSource.isEmpty()) {
 
 				Stream<JavaClass> referenceTypes = type.getReferenceTypes();
 

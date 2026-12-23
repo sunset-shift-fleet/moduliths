@@ -18,6 +18,7 @@ package org.moduliths.model;
 import lombok.AccessLevel;
 import lombok.RequiredArgsConstructor;
 
+import java.io.Serial;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
@@ -35,7 +36,7 @@ import org.springframework.util.Assert;
 @RequiredArgsConstructor(staticName = "of", access = AccessLevel.PRIVATE)
 public class Violations extends RuntimeException {
 
-	private static final long serialVersionUID = 6863781504675034691L;
+	@Serial private static final long serialVersionUID = 6863781504675034691L;
 
 	public static Violations NONE = new Violations(Collections.emptyList());
 
@@ -113,7 +114,7 @@ public class Violations extends RuntimeException {
 
 	private static class ArchitecturalViolation extends RuntimeException {
 
-		private static final long serialVersionUID = 3587887036508024142L;
+		@Serial private static final long serialVersionUID = 3587887036508024142L;
 
 		public ArchitecturalViolation(String message) {
 			super(message);

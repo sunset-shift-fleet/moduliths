@@ -113,7 +113,7 @@ public class NamedInterfaces implements Iterable<NamedInterface> {
 			});
 
 			// Simply add candidate
-			if (!existing.isPresent()) {
+			if (existing.isEmpty()) {
 				namedInterfaces.add(candidate);
 			}
 		}
