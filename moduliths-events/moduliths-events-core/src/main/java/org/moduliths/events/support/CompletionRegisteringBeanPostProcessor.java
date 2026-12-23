@@ -105,9 +105,7 @@ public class CompletionRegisteringBeanPostProcessor implements BeanPostProcessor
 
 		private static Object createCompletionRegisteringProxy(Object bean, Advice interceptor) {
 
-			if (bean instanceof Advised) {
-
-				Advised advised = (Advised) bean;
+			if (bean instanceof Advised advised) {
 				advised.addAdvice(advised.getAdvisors().length, interceptor);
 
 				return bean;

@@ -31,7 +31,6 @@ import java.io.StringWriter;
 import java.io.Writer;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.nio.file.Paths;
 import java.util.*;
 import java.util.Map.Entry;
 import java.util.function.BiConsumer;
@@ -503,8 +502,8 @@ public class Documenter {
 
 		try {
 
-			Files.createDirectories(Paths.get(outputFolder));
-			Path filePath = Paths.get(outputFolder, name);
+			Files.createDirectories(Path.of(outputFolder));
+			Path filePath = Path.of(outputFolder, name);
 			Files.deleteIfExists(filePath);
 
 			return Files.createFile(filePath);
